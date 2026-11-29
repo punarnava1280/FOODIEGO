@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieGo | Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🍔 FOODIEGO</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="offers.html">Offers</a>
+        <a href="checkout.html">Cart 🛒 <span id="cartCount">0</span></a>
+    </nav>
+</header>
+
+<section class="menu-hero">
+    <h1>Your Cart 🛒</h1>
+    <p>Almost there! Your delicious food is waiting.</p>
+</section>
+
+<section class="container checkout-layout">
+
+    <div class="checkout-box">
+        <h2>Your Items</h2>
+        <div id="checkoutItems"></div>
+    </div>
+
+    <div class="checkout-box">
+        <h2>Delivery Details 📍</h2>
+
+        <form id="checkoutForm">
+
+            <input type="text" id="customerName"
+                   placeholder="Full Name" required>
+
+            <input type="tel" id="customerPhone"
+                   placeholder="Phone Number" pattern="[0-9]{10}" required>
+
+            <textarea id="customerAddress"
+                      placeholder="Complete Delivery Address"
+                      required></textarea>
+
+            <select id="paymentMethod" required>
+                <option value="">Select Payment Method</option>
+                <option value="Cash on Delivery">Cash on Delivery</option>
+                <option value="UPI">UPI</option>
+                <option value="Card">Credit / Debit Card</option>
+            </select>
+
+            <h3>Available Coupons 🎁</h3>
+
+            <div class="coupon-list">
+                <button type="button" onclick="applyOffer('FIRSTFREE')">
+                    FIRSTFREE
+                </button>
+
+                <button type="button" onclick="applyOffer('WELCOME50')">
+                    WELCOME50
+                </button>
+
+                <button type="button" onclick="applyOffer('FEAST20')">
+                    FEAST20
+                </button>
+
+                <button type="button" onclick="applyOffer('YUM10')">
+                    YUM10
+                </button>
+            </div>
+
+            <div class="coupon-input">
+                <input type="text" id="couponCode"
+                       placeholder="Enter coupon code">
+
+                <button type="button" onclick="applyCoupon()">
+                    Apply
+                </button>
+            </div>
+
+            <p id="couponMessage" class="offer-message"></p>
+
+            <div class="bill">
+                <h3>Bill Details</h3>
+
+                <p>Item Total <span>₹<span id="itemTotal">0</span></span></p>
+
+                <p>Delivery Fee <span>₹<span id="deliveryFee">40</span></span></p>
+
+                <p>Discount <span>- ₹<span id="discount">0</span></span></p>
+
+                <hr>
+
+                <h3>Grand Total
+                    <span>₹<span id="grandTotal">0</span></span>
+                </h3>
+            </div>
+
+            <button type="submit" class="place-order">
+                PLACE ORDER →
+            </button>
+
+        </form>
+    </div>
+
+</section>
+
+<footer>
+    <p>FOODIEGO © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

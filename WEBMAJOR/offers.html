@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieGo | Offers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🍔 FOODIEGO</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="offers.html">Offers</a>
+        <a href="checkout.html">Cart 🛒 <span id="cartCount">0</span></a>
+    </nav>
+</header>
+
+<section class="menu-hero">
+    <h1>Offers & Discounts 🎁</h1>
+    <p>More food, less spending!</p>
+</section>
+
+<section class="container">
+    <div class="offer-grid large-offers">
+
+        <div class="offer-card">
+            <h2>🚚 FREE DELIVERY</h2>
+            <p>Get free delivery on your order.</p>
+            <h3>FIRSTFREE</h3>
+            <button onclick="applyOffer('FIRSTFREE')">Apply Offer</button>
+        </div>
+
+        <div class="offer-card">
+            <h2>🔥 50% OFF</h2>
+            <p>Get 50% off on orders above ₹799. Maximum discount ₹200.</p>
+            <h3>WELCOME50</h3>
+            <button onclick="applyOffer('WELCOME50')">Apply Offer</button>
+        </div>
+
+        <div class="offer-card">
+            <h2>🎉 20% OFF</h2>
+            <p>Get 20% off on orders above ₹499. Maximum discount ₹150.</p>
+            <h3>FEAST20</h3>
+            <button onclick="applyOffer('FEAST20')">Apply Offer</button>
+        </div>
+
+        <div class="offer-card">
+            <h2>🍟 10% OFF</h2>
+            <p>Get 10% off on orders above ₹299. Maximum discount ₹75.</p>
+            <h3>YUM10</h3>
+            <button onclick="applyOffer('YUM10')">Apply Offer</button>
+        </div>
+
+    </div>
+
+    <p id="menuOfferMessage" class="offer-message"></p>
+
+    <div class="center">
+        <a href="index.html" class="button">Order Now 🍔</a>
+    </div>
+</section>
+
+<footer>
+    <p>FOODIEGO © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,512 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+:root {
+    --red: #e8401c;
+    --dark: #202020;
+    --yellow: #ffbd35;
+    --bg: #fff8f2;
+    --green: #279b55;
+}
+
+body {
+    background: var(--bg);
+    color: var(--dark);
+    padding-bottom: 20px;
+}
+
+.navbar {
+    background: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px #00000010;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: var(--red);
+    font-size: 25px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: var(--red);
+}
+
+#cartCount {
+    background: var(--red);
+    color: white;
+    padding: 3px 8px;
+    border-radius: 20px;
+}
+
+.hero {
+    min-height: 330px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #ffdfb8, #ffb9a3);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero input {
+    width: min(500px, 90%);
+}
+
+input, textarea, select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-size: 15px;
+    width: 100%;
+    margin: 7px 0;
+}
+
+.container {
+    padding: 40px 7%;
+}
+
+.container h2 {
+    margin-bottom: 22px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.category-grid button {
+    border: none;
+    background: white;
+    padding: 20px 10px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.category-grid button:hover {
+    background: #ffe5d9;
+    transform: translateY(-3px);
+}
+
+.section-heading,
+.menu-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.veg-toggle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.veg-toggle input {
+    width: auto;
+    margin: 0;
+    accent-color: var(--green);
+}
+
+.restaurant-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+.restaurant-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #00000012;
+    transition: .2s;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+}
+
+.restaurant-image {
+    height: 145px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+.restaurant-info {
+    padding: 18px;
+}
+
+.restaurant-info h3 {
+    margin-bottom: 8px;
+}
+
+.restaurant-info p {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 19px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.button:hover,
+.place-order:hover {
+    background: #c82e11;
+}
+
+.menu-hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(120deg, #ffdfb8, #ffc1a6);
+}
+
+.menu-hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.menu-offers {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin: 30px 0;
+    box-shadow: 0 3px 15px #00000010;
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.offer-card {
+    background: linear-gradient(135deg, #fff0dc, #ffe0d5);
+    padding: 22px;
+    border-radius: 13px;
+    text-align: center;
+    border: 1px dashed #e89a72;
+}
+
+.offer-card h3,
+.offer-card h2 {
+    color: var(--red);
+    margin-bottom: 10px;
+}
+
+.offer-card p {
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.offer-card button {
+    background: var(--dark);
+    color: white;
+    padding: 9px 18px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.offer-card button:hover {
+    background: var(--red);
+}
+
+.offer-message {
+    color: var(--green);
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.menu-category {
+    margin: 35px 0;
+}
+
+.menu-category h2 {
+    border-bottom: 2px solid #f0d2c3;
+    padding-bottom: 12px;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.food-card {
+    background: white;
+    padding: 17px;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px #00000010;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 175px;
+}
+
+.food-card h3 {
+    margin-bottom: 7px;
+}
+
+.food-card p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.food-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.price {
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border: 1px solid var(--green);
+    border-radius: 8px;
+    padding: 4px 7px;
+    color: var(--green);
+}
+
+.quantity-control button {
+    border: none;
+    background: transparent;
+    color: var(--green);
+    font-size: 22px;
+    font-weight: 900;
+    cursor: pointer;
+    width: 22px;
+}
+
+.quantity-control span {
+    font-weight: 800;
+    min-width: 15px;
+    text-align: center;
+}
+
+.floating-cart {
+    position: sticky;
+    bottom: 12px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 700px;
+    background: #222;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 4px 20px #0004;
+    z-index: 50;
+}
+
+.floating-cart p {
+    color: #ffbd35;
+    margin-top: 4px;
+}
+
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: start;
+    gap: 25px;
+}
+
+.checkout-box {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px #00000010;
+    margin-bottom: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info p {
+    color: #777;
+    margin-top: 5px;
+}
+
+.coupon-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+}
+
+.coupon-list button {
+    border: 1px dashed var(--red);
+    background: #fff1e9;
+    color: var(--red);
+    padding: 9px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.coupon-input {
+    display: flex;
+    gap: 8px;
+}
+
+.coupon-input button {
+    background: var(--dark);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0 18px;
+    cursor: pointer;
+}
+
+.bill {
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.bill p,
+.bill h3 {
+    display: flex;
+    justify-content: space-between;
+    margin: 12px 0;
+}
+
+.place-order {
+    background: var(--red);
+    color: white;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: 800;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.order-success {
+    text-align: center;
+    max-width: 650px;
+    margin: auto;
+}
+
+.success-icon {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.order-success h1 {
+    color: var(--green);
+    margin-bottom: 12px;
+}
+
+.order-success .checkout-box {
+    text-align: left;
+    margin: 25px 0;
+}
+
+.center {
+    text-align: center;
+    margin: 30px;
+}
+
+footer {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
+
+@media(max-width: 750px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+}

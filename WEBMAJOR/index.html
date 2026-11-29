@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieGo | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🍔 FOODIEGO</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="offers.html">Offers</a>
+        <a href="checkout.html">Cart 🛒 <span id="cartCount">0</span></a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>Good Food. Good Mood. 😋</h1>
+        <p>Your favourite food from Bengaluru's favourite restaurants.</p>
+        <input type="text" id="restaurantSearch"
+               placeholder="Search restaurants or cuisines...">
+    </div>
+</section>
+
+<section class="container">
+    <h2>Explore Food Categories 🍽️</h2>
+
+    <div class="category-grid">
+        <button onclick="searchCategory('Biryani')">🍚 Biryani</button>
+        <button onclick="searchCategory('Pizza')">🍕 Pizza</button>
+        <button onclick="searchCategory('Burger')">🍔 Burgers</button>
+        <button onclick="searchCategory('South Indian')">🥞 South Indian</button>
+        <button onclick="searchCategory('Chinese')">🥡 Chinese</button>
+        <button onclick="searchCategory('Mexican')">🌮 Mexican</button>
+        <button onclick="searchCategory('Healthy')">🥗 Healthy</button>
+        <button onclick="searchCategory('Desserts')">🍰 Desserts</button>
+    </div>
+</section>
+
+<section class="container">
+    <div class="section-heading">
+        <h2>Popular Restaurants in Bengaluru 📍</h2>
+        <label class="veg-toggle">
+            <input type="checkbox" id="homeVegFilter">
+            🟢 Veg Only
+        </label>
+    </div>
+
+    <div class="restaurant-grid" id="restaurantList"></div>
+</section>
+
+<footer>
+    <h2>🍔 FOODIEGO</h2>
+    <p>Delivering happiness, one meal at a time!</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

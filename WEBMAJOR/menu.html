@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieGo | Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🍔 FOODIEGO</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="offers.html">Offers</a>
+        <a href="checkout.html">Cart 🛒 <span id="cartCount">0</span></a>
+    </nav>
+</header>
+
+<section class="menu-hero">
+    <h1 id="restaurantName">Restaurant Menu</h1>
+    <p>Choose your favourites and add them to your cart!</p>
+</section>
+
+<section class="container">
+
+    <div class="menu-toolbar">
+        <label class="veg-toggle">
+            <input type="checkbox" id="menuVegFilter">
+            🟢 Veg Only
+        </label>
+
+        <a href="checkout.html" class="button">View Cart 🛒</a>
+    </div>
+
+    <div class="menu-offers">
+        <h2>🎉 Offers for your order</h2>
+
+        <div class="offer-grid">
+            <div class="offer-card">
+                <h3>🚚 FREE DELIVERY</h3>
+                <p>Use FIRSTFREE</p>
+                <button onclick="applyOffer('FIRSTFREE')">Apply</button>
+            </div>
+
+            <div class="offer-card">
+                <h3>50% OFF</h3>
+                <p>On orders above ₹799</p>
+                <button onclick="applyOffer('WELCOME50')">Apply</button>
+            </div>
+
+            <div class="offer-card">
+                <h3>20% OFF</h3>
+                <p>On orders above ₹499</p>
+                <button onclick="applyOffer('FEAST20')">Apply</button>
+            </div>
+
+            <div class="offer-card">
+                <h3>10% OFF</h3>
+                <p>On orders above ₹299</p>
+                <button onclick="applyOffer('YUM10')">Apply</button>
+            </div>
+        </div>
+
+        <p id="menuOfferMessage" class="offer-message"></p>
+    </div>
+
+    <div id="menuItems"></div>
+
+</section>
+
+<div class="floating-cart" id="floatingCart">
+    <div>
+        <strong><span id="floatingCount">0</span> items added</strong>
+        <p>₹<span id="floatingTotal">0</span></p>
+    </div>
+
+    <a href="checkout.html" class="button">View Cart →</a>
+</div>
+
+<footer>
+    <p>FOODIEGO © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
